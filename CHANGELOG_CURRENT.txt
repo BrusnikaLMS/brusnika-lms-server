@@ -1,0 +1,303 @@
+## RU (Русский)
+## ✨ Главное в этом релизе
+
+### 👥 Группы обучения
+В группах обучения теперь доступны все типы контента, назначение группы и настройка периодичности. Исправлены заголовок и значки окна выбора контента группы, а при определении состава проектов учитывается актуальный состав Битрикс24.
+
+### 🎓 Программы и курсы
+Статус объекта в программах и курсах теперь единый. В строгом курсе кнопка «Следующий модуль» корректно работает на тесте, пройденном в любом месте.
+
+### 📖 Лонгриды
+В пунктах аккордеона и вкладок лонгрида можно добавлять картинки из медиатеки.
+
+### 📥 Импорт тестов
+При пустом результате разбора импорт тестов теперь показывает ошибку вместо ложного сообщения «Импорт завершён».
+
+---
+
+## EN (English)
+## ✨ Highlights of this release
+
+### 👥 Learning groups
+Learning groups now support all content types, group assignment and recurrence settings. The title and icons of the group content selection window have been fixed, and project composition now accounts for the current Bitrix24 composition.
+
+### 🎓 Programs and courses
+Object status is now unified across programs and courses. In a strict course, the "Next module" button now works correctly on a test passed anywhere.
+
+### 📖 Longreads
+Images from the media library can now be added to accordion items and tabs in longreads.
+
+### 📥 Test import
+When parsing yields an empty result, test import now shows an error instead of a false "Import completed" message.
+
+---
+
+## UA (Українська)
+## ✨ Головне в цьому релізі
+
+### 👥 Групи навчання
+У групах навчання тепер доступні всі типи контенту, призначення групи та налаштування періодичності. Виправлено заголовок і значки вікна вибору контенту групи, а під час визначення складу проєктів враховується актуальний склад Бітрікс24.
+
+### 🎓 Програми та курси
+Статус об'єкта в програмах і курсах тепер єдиний. У строгому курсі кнопка «Наступний модуль» коректно працює на тесті, пройденому будь-де.
+
+### 📖 Лонгриди
+У пунктах акордеона та вкладок лонгриду можна додавати зображення з медіатеки.
+
+### 📥 Імпорт тестів
+За порожнього результату розбору імпорт тестів тепер показує помилку замість хибного повідомлення «Імпорт завершено».
+
+---
+
+## FR (Français)
+## ✨ Les points clés de cette version
+
+### 👥 Groupes d'apprentissage
+Les groupes d'apprentissage prennent désormais en charge tous les types de contenu, l'affectation de groupe et les paramètres de périodicité. Le titre et les icônes de la fenêtre de sélection du contenu du groupe ont été corrigés, et la composition des projets tient désormais compte de la composition actuelle de Bitrix24.
+
+### 🎓 Programmes et cours
+Le statut des objets est désormais unifié entre les programmes et les cours. Dans un cours strict, le bouton « Module suivant » fonctionne correctement sur un test réussi n'importe où.
+
+### 📖 Longreads
+Il est désormais possible d'ajouter des images de la médiathèque dans les éléments d'accordéon et les onglets des longreads.
+
+### 📥 Import de tests
+Lorsque l'analyse renvoie un résultat vide, l'import de tests affiche désormais une erreur au lieu d'un faux message « Import terminé ».
+
+---
+
+## IT (Italiano)
+## ✨ Punti salienti di questa versione
+
+### 👥 Gruppi di apprendimento
+I gruppi di apprendimento ora supportano tutti i tipi di contenuto, l'assegnazione del gruppo e le impostazioni di periodicità. Sono stati corretti il titolo e le icone della finestra di selezione del contenuto del gruppo e la composizione dei progetti ora tiene conto della composizione attuale di Bitrix24.
+
+### 🎓 Programmi e corsi
+Lo stato degli oggetti è ora unificato tra programmi e corsi. In un corso rigoroso, il pulsante «Modulo successivo» funziona correttamente su un test superato ovunque.
+
+### 📖 Longread
+Ora è possibile aggiungere immagini dalla mediateca negli elementi a fisarmonica e nelle schede dei longread.
+
+### 📥 Importazione dei test
+Quando l'analisi restituisce un risultato vuoto, l'importazione dei test ora mostra un errore invece del falso messaggio «Importazione completata».
+
+---
+
+## DE (Deutsch)
+## ✨ Das Wichtigste in diesem Release
+
+### 👥 Lerngruppen
+Lerngruppen unterstützen jetzt alle Inhaltstypen, die Gruppenzuweisung und die Einstellungen für die Wiederholung. Titel und Symbole des Fensters zur Auswahl von Gruppeninhalten wurden korrigiert, und die Projektzusammensetzung berücksichtigt nun die aktuelle Zusammensetzung von Bitrix24.
+
+### 🎓 Programme und Kurse
+Der Objektstatus ist jetzt in Programmen und Kursen einheitlich. In einem strengen Kurs funktioniert die Schaltfläche „Nächstes Modul“ nun korrekt bei einem überall bestandenen Test.
+
+### 📖 Longreads
+In Akkordeon-Elementen und Tabs von Longreads können jetzt Bilder aus der Mediathek hinzugefügt werden.
+
+### 📥 Testimport
+Wenn die Analyse ein leeres Ergebnis liefert, zeigt der Testimport jetzt einen Fehler statt einer falschen Meldung „Import abgeschlossen“ an.
+
+---
+
+## TR (Türkçe)
+## ✨ Bu sürümde öne çıkanlar
+
+### 👥 Öğrenme grupları
+Öğrenme grupları artık tüm içerik türlerini, grup atamasını ve periyot ayarlarını destekliyor. Grup içeriği seçim penceresinin başlığı ve simgeleri düzeltildi ve proje bileşimi artık Bitrix24'ün güncel bileşimini dikkate alıyor.
+
+### 🎓 Programlar ve kurslar
+Nesne durumu artık programlar ve kurslar arasında birleşik. Katı bir kursta "Sonraki modül" düğmesi, herhangi bir yerde geçilen bir testte artık doğru şekilde çalışıyor.
+
+### 📖 Uzun okumalar
+Uzun okumalarda akordeon öğelerine ve sekmelere artık medya kütüphanesinden görseller eklenebiliyor.
+
+### 📥 Test içe aktarma
+Ayrıştırma boş sonuç verdiğinde, test içe aktarma artık yanlış "İçe aktarma tamamlandı" mesajı yerine bir hata gösteriyor.
+
+---
+
+## PL (Polski)
+## ✨ Najważniejsze w tym wydaniu
+
+### 👥 Grupy szkoleniowe
+Grupy szkoleniowe obsługują teraz wszystkie typy treści, przypisanie grupy i ustawienia cykliczności. Poprawiono tytuł i ikony okna wyboru treści grupy, a skład projektów uwzględnia teraz aktualny skład Bitrix24.
+
+### 🎓 Programy i kursy
+Status obiektu jest teraz ujednolicony w programach i kursach. W kursie ścisłym przycisk „Następny moduł” działa teraz poprawnie w przypadku testu zaliczonego w dowolnym miejscu.
+
+### 📖 Longready
+Do elementów akordeonu i kart longreadów można teraz dodawać obrazy z biblioteki mediów.
+
+### 📥 Import testów
+Gdy analiza zwraca pusty wynik, import testów pokazuje teraz błąd zamiast fałszywego komunikatu „Import zakończony”.
+
+---
+
+## PT (Português)
+## ✨ Destaques desta versão
+
+### 👥 Grupos de aprendizagem
+Os grupos de aprendizagem agora oferecem suporte a todos os tipos de conteúdo, atribuição de grupo e configurações de periodicidade. O título e os ícones da janela de seleção de conteúdo do grupo foram corrigidos, e a composição dos projetos agora considera a composição atual do Bitrix24.
+
+### 🎓 Programas e cursos
+O status do objeto agora é unificado entre programas e cursos. Em um curso rigoroso, o botão "Próximo módulo" agora funciona corretamente em um teste aprovado em qualquer lugar.
+
+### 📖 Longreads
+Agora é possível adicionar imagens da midiateca nos itens de acordeão e nas abas dos longreads.
+
+### 📥 Importação de testes
+Quando a análise retorna um resultado vazio, a importação de testes agora mostra um erro em vez da mensagem falsa "Importação concluída".
+
+---
+
+## ES (Español)
+## ✨ Lo más destacado de esta versión
+
+### 👥 Grupos de aprendizaje
+Los grupos de aprendizaje ahora admiten todos los tipos de contenido, la asignación de grupo y la configuración de periodicidad. Se corrigieron el título y los iconos de la ventana de selección de contenido del grupo, y la composición de los proyectos ahora tiene en cuenta la composición actual de Bitrix24.
+
+### 🎓 Programas y cursos
+El estado del objeto ahora es unificado en programas y cursos. En un curso estricto, el botón «Siguiente módulo» ahora funciona correctamente en un test aprobado en cualquier lugar.
+
+### 📖 Longreads
+Ahora se pueden añadir imágenes de la mediateca en los elementos de acordeón y las pestañas de los longreads.
+
+### 📥 Importación de tests
+Cuando el análisis devuelve un resultado vacío, la importación de tests ahora muestra un error en lugar del falso mensaje «Importación completada».
+
+---
+
+## VN (Tiếng Việt)
+## ✨ Điểm nổi bật trong bản phát hành này
+
+### 👥 Nhóm học tập
+Nhóm học tập giờ đây hỗ trợ tất cả các loại nội dung, việc gán nhóm và cài đặt chu kỳ. Tiêu đề và biểu tượng của cửa sổ chọn nội dung nhóm đã được sửa, và thành phần dự án giờ đây tính đến thành phần hiện tại của Bitrix24.
+
+### 🎓 Chương trình và khóa học
+Trạng thái đối tượng giờ đây được thống nhất giữa chương trình và khóa học. Trong khóa học nghiêm ngặt, nút "Mô-đun tiếp theo" giờ đây hoạt động chính xác với bài kiểm tra đã vượt qua ở bất kỳ đâu.
+
+### 📖 Longread
+Giờ đây có thể thêm hình ảnh từ thư viện phương tiện vào các mục accordion và tab của longread.
+
+### 📥 Nhập bài kiểm tra
+Khi phân tích trả về kết quả rỗng, việc nhập bài kiểm tra giờ đây hiển thị lỗi thay vì thông báo sai "Nhập hoàn tất".
+
+---
+
+## ZH (中文)
+## ✨ 本次发布亮点
+
+### 👥 学习小组
+学习小组现已支持所有内容类型、小组分配和周期性设置。修复了小组内容选择窗口的标题和图标，项目构成现在会考虑 Bitrix24 的当前构成。
+
+### 🎓 项目与课程
+项目和课程中的对象状态现已统一。在严格课程中，"下一模块"按钮现在可在任意位置通过的测试上正确工作。
+
+### 📖 长读
+现在可以在长读的手风琴项和标签页中添加来自媒体库的图片。
+
+### 📥 测试导入
+当解析结果为空时，测试导入现在会显示错误，而不是错误的"导入完成"消息。
+
+---
+
+## JA (日本語)
+## ✨ このリリースのハイライト
+
+### 👥 学習グループ
+学習グループで、すべてのコンテンツタイプ、グループの割り当て、周期性の設定が利用できるようになりました。グループのコンテンツ選択ウィンドウのタイトルとアイコンを修正し、プロジェクトの構成が Bitrix24 の現在の構成を考慮するようになりました。
+
+### 🎓 プログラムとコース
+プログラムとコース間でオブジェクトのステータスが統一されました。厳格なコースでは、「次のモジュール」ボタンがどこで合格したテストでも正しく動作するようになりました。
+
+### 📖 ロングリード
+ロングリードのアコーディオン項目とタブに、メディアライブラリから画像を追加できるようになりました。
+
+### 📥 テストのインポート
+解析結果が空の場合、テストのインポートは誤った「インポート完了」メッセージの代わりにエラーを表示するようになりました。
+
+---
+
+## KZ (Қазақша)
+## ✨ Осы шығарылымдағы басты жаңалықтар
+
+### 👥 Оқу топтары
+Оқу топтарында енді контенттің барлық түрлері, топты тағайындау және мерзімділік параметрлері қолжетімді. Топ контентін таңдау терезесінің тақырыбы мен белгішелері түзетілді, ал жобалар құрамы енді Bitrix24-тің ағымдағы құрамын ескереді.
+
+### 🎓 Бағдарламалар мен курстар
+Бағдарламалар мен курстардағы нысан мәртебесі енді біріңғай. Қатаң курста «Келесі модуль» түймесі кез келген жерде тапсырылған тестте дұрыс жұмыс істейді.
+
+### 📖 Лонгридтер
+Лонгридтің аккордеон тармақтары мен қойындыларына медиатекадан суреттер қосуға болады.
+
+### 📥 Тесттерді импорттау
+Талдау нәтижесі бос болған кезде тесттерді импорттау енді жалған «Импорт аяқталды» хабарламасының орнына қатені көрсетеді.
+
+---
+
+## AR (العربية)
+## ✨ أبرز ما في هذا الإصدار
+
+### 👥 مجموعات التعلّم
+تدعم مجموعات التعلّم الآن جميع أنواع المحتوى وتعيين المجموعة وإعدادات الدورية. تم إصلاح عنوان وأيقونات نافذة اختيار محتوى المجموعة، وأصبح تكوين المشاريع يراعي التكوين الحالي لـ Bitrix24.
+
+### 🎓 البرامج والدورات
+أصبحت حالة الكائن موحّدة الآن بين البرامج والدورات. في الدورة الصارمة، يعمل زر «الوحدة التالية» الآن بشكل صحيح مع اختبار تم اجتيازه في أي مكان.
+
+### 📖 القراءات الطويلة
+يمكن الآن إضافة صور من مكتبة الوسائط إلى عناصر الأكورديون وعلامات التبويب في القراءات الطويلة.
+
+### 📥 استيراد الاختبارات
+عندما يعيد التحليل نتيجة فارغة، يعرض استيراد الاختبارات الآن خطأً بدلاً من رسالة «اكتمل الاستيراد» الخاطئة.
+
+---
+
+## ID (Bahasa Indonesia)
+## ✨ Sorotan dalam rilis ini
+
+### 👥 Grup pembelajaran
+Grup pembelajaran kini mendukung semua jenis konten, penetapan grup, dan pengaturan periodisitas. Judul dan ikon jendela pemilihan konten grup telah diperbaiki, dan komposisi proyek kini memperhitungkan komposisi Bitrix24 saat ini.
+
+### 🎓 Program dan kursus
+Status objek kini disatukan di seluruh program dan kursus. Dalam kursus ketat, tombol "Modul berikutnya" kini berfungsi dengan benar pada tes yang lulus di mana pun.
+
+### 📖 Longread
+Gambar dari pustaka media kini dapat ditambahkan ke item akordeon dan tab pada longread.
+
+### 📥 Impor tes
+Saat penguraian menghasilkan hasil kosong, impor tes kini menampilkan kesalahan alih-alih pesan palsu "Impor selesai".
+
+---
+
+## MS (Bahasa Melayu)
+## ✨ Sorotan dalam keluaran ini
+
+### 👥 Kumpulan pembelajaran
+Kumpulan pembelajaran kini menyokong semua jenis kandungan, penetapan kumpulan dan tetapan kekerapan. Tajuk dan ikon tetingkap pemilihan kandungan kumpulan telah diperbaiki, dan komposisi projek kini mengambil kira komposisi Bitrix24 semasa.
+
+### 🎓 Program dan kursus
+Status objek kini disatukan merentas program dan kursus. Dalam kursus ketat, butang "Modul seterusnya" kini berfungsi dengan betul pada ujian yang lulus di mana-mana sahaja.
+
+### 📖 Bacaan panjang
+Imej daripada pustaka media kini boleh ditambah pada item akordion dan tab dalam bacaan panjang.
+
+### 📥 Import ujian
+Apabila penghuraian menghasilkan keputusan kosong, import ujian kini memaparkan ralat dan bukannya mesej palsu "Import selesai".
+
+---
+
+## TH (ไทย)
+## ✨ ไฮไลต์ในรีลีสนี้
+
+### 👥 กลุ่มการเรียนรู้
+กลุ่มการเรียนรู้รองรับเนื้อหาทุกประเภท การกำหนดกลุ่ม และการตั้งค่าความถี่แล้ว แก้ไขชื่อและไอคอนของหน้าต่างเลือกเนื้อหากลุ่ม และองค์ประกอบของโปรเจกต์คำนึงถึงองค์ประกอบปัจจุบันของ Bitrix24 แล้ว
+
+### 🎓 โปรแกรมและหลักสูตร
+สถานะของออบเจกต์เป็นแบบเดียวกันในโปรแกรมและหลักสูตรแล้ว ในหลักสูตรแบบเข้มงวด ปุ่ม "โมดูลถัดไป" ทำงานอย่างถูกต้องกับแบบทดสอบที่ผ่านจากที่ใดก็ได้
+
+### 📖 ลองรีด
+สามารถเพิ่มรูปภาพจากคลังสื่อในรายการแอคคอร์เดียนและแท็บของลองรีดได้แล้ว
+
+### 📥 การนำเข้าแบบทดสอบ
+เมื่อการแยกวิเคราะห์ได้ผลลัพธ์ว่างเปล่า การนำเข้าแบบทดสอบจะแสดงข้อผิดพลาดแทนข้อความ "นำเข้าเสร็จสิ้น" ที่ไม่ถูกต้อง
