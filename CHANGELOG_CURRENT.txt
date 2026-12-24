@@ -1,0 +1,357 @@
+## RU (Русский)
+## ✨ Главное в этом релизе
+
+### 💳 Оплата в USD через Робокассу
+Прямая оплата в USD теперь открывается через Робокассу с подтверждением статуса заказа через ЛМС, а итоговая цена в USD показывается рядом с формой и в шапке окна заказа. Закрытое оформление и предупреждение о списании переведены на 18 языков.
+
+### 📚 SCORM и уроки
+Исправлен запуск SCORM 2004 3rd Edition в новом сеансе для каждого урока и сохранение результата 1.2 при смене урока в текущей попытке курса. На Android устранена проблема с отображением SCORM iSpring — фрейм больше не опускается ниже 70% экрана.
+
+### 🎯 Оценка 360° и компетенции
+Результаты обучающегося открываются со сводной матрицей, в выводах показываются цели, а в матрице — пять уровней. В профилях компетенций добавлены копирование, поиск и выгрузка в Excel, исправлены выбор сотрудников и задачи 360°.
+
+### 👥 Компания и экстранет
+Добавлены создание, импорт и вход в экстранет, а новому ученику при ручном создании и импорте XLSX отправляется письмо с логином и паролем. Также добавлена плитка интеграции Microsoft Teams.
+
+### 📊 Отчёты и миграция
+Добавлена выгрузка eNPS по подразделениям в Excel. При миграции появился выбор портала назначения и понятные ошибки переноса, а портал «только для чтения» теперь распознаётся с плашкой и прохождением без молчаливых потерь.
+
+---
+
+## EN (English)
+## ✨ Highlights of this release
+
+### 💳 USD payments via Robokassa
+Direct USD payments now open through Robokassa with order status confirmation via LMS, and the final USD price is shown next to the form and in the order window header. The closed checkout and charge warning have been translated into 18 languages.
+
+### 📚 SCORM and lessons
+SCORM 2004 3rd Edition now launches in a new session for each lesson, and result 1.2 is preserved when switching lessons within the current course attempt. On Android, the SCORM iSpring display issue is fixed — the frame no longer drops below 70% of the screen.
+
+### 🎯 360° assessment and competencies
+Learner results now open with a summary matrix, goals are shown in the conclusions, and the matrix displays five levels. Competency profiles gained copying, search and Excel export, and employee selection and 360° tasks have been fixed.
+
+### 👥 Company and extranet
+Extranet creation, import and sign-in have been added, and a new learner receives a login and password email on manual creation and XLSX import. A Microsoft Teams integration tile has also been added.
+
+### 📊 Reports and migration
+eNPS export by department to Excel has been added. Migration now offers destination portal selection and clear transfer errors, and a "read-only" portal is recognized with a banner and completion without silent data loss.
+
+---
+
+## UA (Українська)
+## ✨ Головне в цьому релізі
+
+### 💳 Оплата в USD через Робокасу
+Пряма оплата в USD тепер відкривається через Робокасу з підтвердженням статусу замовлення через ЛМС, а підсумкова ціна в USD показується поруч із формою та в заголовку вікна замовлення. Закрите оформлення та попередження про списання перекладено на 18 мов.
+
+### 📚 SCORM і уроки
+Виправлено запуск SCORM 2004 3rd Edition у новому сеансі для кожного уроку та збереження результату 1.2 під час зміни уроку в поточній спробі курсу. На Android усунуто проблему з відображенням SCORM iSpring — фрейм більше не опускається нижче 70% екрана.
+
+### 🎯 Оцінювання 360° і компетенції
+Результати учня відкриваються зі зведеною матрицею, у висновках показуються цілі, а в матриці — п'ять рівнів. У профілях компетенцій додано копіювання, пошук і вивантаження в Excel, виправлено вибір співробітників і завдання 360°.
+
+### 👥 Компанія та екстранет
+Додано створення, імпорт і вхід в екстранет, а новому учню під час ручного створення та імпорту XLSX надсилається лист із логіном і паролем. Також додано плитку інтеграції Microsoft Teams.
+
+### 📊 Звіти та міграція
+Додано вивантаження eNPS за підрозділами в Excel. Під час міграції з'явився вибір порталу призначення та зрозумілі помилки перенесення, а портал «лише для читання» тепер розпізнається з плашкою та проходженням без мовчазних втрат.
+
+---
+
+## FR (Français)
+## ✨ Points forts de cette version
+
+### 💳 Paiements en USD via Robokassa
+Les paiements directs en USD s'ouvrent désormais via Robokassa avec confirmation du statut de la commande via le LMS, et le prix final en USD s'affiche à côté du formulaire et dans l'en-tête de la fenêtre de commande. Le paiement fermé et l'avertissement de débit ont été traduits en 18 langues.
+
+### 📚 SCORM et leçons
+SCORM 2004 3rd Edition se lance désormais dans une nouvelle session pour chaque leçon, et le résultat 1.2 est conservé lors du changement de leçon dans la tentative de cours en cours. Sur Android, le problème d'affichage de SCORM iSpring est corrigé — le cadre ne descend plus sous 70 % de l'écran.
+
+### 🎯 Évaluation 360° et compétences
+Les résultats de l'apprenant s'ouvrent avec une matrice récapitulative, les objectifs apparaissent dans les conclusions et la matrice affiche cinq niveaux. Les profils de compétences gagnent la copie, la recherche et l'export Excel, et la sélection des collaborateurs ainsi que les tâches 360° ont été corrigées.
+
+### 👥 Entreprise et extranet
+La création, l'import et la connexion à l'extranet ont été ajoutés, et le nouvel apprenant reçoit un e-mail avec identifiant et mot de passe lors de la création manuelle et de l'import XLSX. Une tuile d'intégration Microsoft Teams a également été ajoutée.
+
+### 📊 Rapports et migration
+L'export eNPS par service vers Excel a été ajouté. La migration propose désormais le choix du portail de destination et des erreurs de transfert claires, et un portail « lecture seule » est reconnu avec une bannière et un parcours sans pertes silencieuses.
+
+---
+
+## IT (Italiano)
+## ✨ Punti salienti di questa versione
+
+### 💳 Pagamenti in USD tramite Robokassa
+I pagamenti diretti in USD ora si aprono tramite Robokassa con conferma dello stato dell'ordine tramite LMS, e il prezzo finale in USD viene mostrato accanto al modulo e nell'intestazione della finestra d'ordine. Il checkout chiuso e l'avviso di addebito sono stati tradotti in 18 lingue.
+
+### 📚 SCORM e lezioni
+SCORM 2004 3rd Edition ora si avvia in una nuova sessione per ogni lezione, e il risultato 1.2 viene conservato quando si cambia lezione nel tentativo di corso corrente. Su Android è stato risolto il problema di visualizzazione di SCORM iSpring — il frame non scende più sotto il 70% dello schermo.
+
+### 🎯 Valutazione 360° e competenze
+I risultati dello studente si aprono con una matrice riepilogativa, gli obiettivi compaiono nelle conclusioni e la matrice mostra cinque livelli. I profili di competenza hanno ora copia, ricerca ed esportazione Excel, e sono stati corretti la selezione dei dipendenti e i task 360°.
+
+### 👥 Azienda ed extranet
+Sono stati aggiunti creazione, importazione e accesso all'extranet, e il nuovo studente riceve un'email con login e password alla creazione manuale e all'importazione XLSX. È stata aggiunta anche una tile di integrazione Microsoft Teams.
+
+### 📊 Report e migrazione
+È stato aggiunto l'export eNPS per reparto in Excel. La migrazione ora offre la scelta del portale di destinazione e messaggi di errore chiari, e un portale "sola lettura" viene riconosciuto con un banner e un completamento senza perdite silenziose.
+
+---
+
+## DE (Deutsch)
+## ✨ Highlights dieses Releases
+
+### 💳 USD-Zahlungen über Robokassa
+Direkte USD-Zahlungen öffnen sich jetzt über Robokassa mit Bestellstatus-Bestätigung über das LMS, und der endgültige USD-Preis wird neben dem Formular und im Kopf des Bestellfensters angezeigt. Der geschlossene Checkout und die Abbuchungswarnung wurden in 18 Sprachen übersetzt.
+
+### 📚 SCORM und Lektionen
+SCORM 2004 3rd Edition startet jetzt in einer neuen Sitzung für jede Lektion, und das Ergebnis 1.2 bleibt beim Wechsel der Lektion im aktuellen Kursversuch erhalten. Auf Android wurde das Anzeigeproblem von SCORM iSpring behoben — der Frame fällt nicht mehr unter 70 % des Bildschirms.
+
+### 🎯 360°-Bewertung und Kompetenzen
+Lernergebnisse öffnen sich mit einer Übersichtsmatrix, Ziele werden in den Schlussfolgerungen angezeigt und die Matrix zeigt fünf Stufen. Kompetenzprofile bieten jetzt Kopieren, Suche und Excel-Export, und Mitarbeiterauswahl sowie 360°-Aufgaben wurden korrigiert.
+
+### 👥 Unternehmen und Extranet
+Erstellung, Import und Anmeldung im Extranet wurden hinzugefügt, und neue Lernende erhalten bei manueller Erstellung und XLSX-Import eine E-Mail mit Login und Passwort. Außerdem wurde eine Microsoft Teams-Integrationskachel hinzugefügt.
+
+### 📊 Berichte und Migration
+Der eNPS-Export nach Abteilung in Excel wurde hinzugefügt. Die Migration bietet jetzt die Auswahl des Zielportals und klare Übertragungsfehler, und ein „Nur-Lese"-Portal wird mit Banner und Abschluss ohne stille Datenverluste erkannt.
+
+---
+
+## TR (Türkçe)
+## ✨ Bu sürümde öne çıkanlar
+
+### 💳 Robokassa üzerinden USD ödemeler
+Doğrudan USD ödemeler artık LMS üzerinden sipariş durumu onayıyla Robokassa üzerinden açılıyor ve nihai USD fiyatı formun yanında ve sipariş penceresi başlığında gösteriliyor. Kapalı ödeme akışı ve tahsilat uyarısı 18 dile çevrildi.
+
+### 📚 SCORM ve dersler
+SCORM 2004 3rd Edition artık her ders için yeni bir oturumda başlatılıyor ve mevcut kurs denemesinde ders değiştirilirken 1.2 sonucu korunuyor. Android'de SCORM iSpring görüntüleme sorunu giderildi — çerçeve artık ekranın %70'inin altına düşmüyor.
+
+### 🎯 360° değerlendirme ve yetkinlikler
+Öğrenci sonuçları özet matrisle açılıyor, sonuçlarda hedefler gösteriliyor ve matris beş seviye içeriyor. Yetkinlik profillerine kopyalama, arama ve Excel dışa aktarma eklendi; çalışan seçimi ve 360° görevleri düzeltildi.
+
+### 👥 Şirket ve ekstranet
+Ekstranet oluşturma, içe aktarma ve giriş eklendi ve yeni öğrenciye manuel oluşturma ve XLSX içe aktarmada kullanıcı adı ve şifre e-postası gönderiliyor. Ayrıca bir Microsoft Teams entegrasyon kutucuğu eklendi.
+
+### 📊 Raporlar ve geçiş
+Departmana göre eNPS'nin Excel'e aktarılması eklendi. Geçiş artık hedef portal seçimi ve anlaşılır aktarım hataları sunuyor ve "salt okunur" portal, sessiz veri kaybı olmadan banner ve tamamlama ile tanınıyor.
+
+---
+
+## PL (Polski)
+## ✨ Najważniejsze w tym wydaniu
+
+### 💳 Płatności w USD przez Robokassę
+Bezpośrednie płatności w USD otwierają się teraz przez Robokassę z potwierdzeniem statusu zamówienia przez LMS, a końcowa cena w USD jest wyświetlana obok formularza i w nagłówku okna zamówienia. Zamknięta realizacja płatności i ostrzeżenie o obciążeniu zostały przetłumaczone na 18 języków.
+
+### 📚 SCORM i lekcje
+SCORM 2004 3rd Edition uruchamia się teraz w nowej sesji dla każdej lekcji, a wynik 1.2 jest zachowywany przy zmianie lekcji w bieżącej próbie kursu. Na Androidzie naprawiono problem wyświetlania SCORM iSpring — ramka nie spada już poniżej 70% ekranu.
+
+### 🎯 Ocena 360° i kompetencje
+Wyniki uczącego się otwierają się z macierzą podsumowującą, cele są pokazywane we wnioskach, a macierz zawiera pięć poziomów. Profile kompetencji zyskały kopiowanie, wyszukiwanie i eksport do Excela, a wybór pracowników i zadania 360° zostały poprawione.
+
+### 👥 Firma i ekstranet
+Dodano tworzenie, import i logowanie do ekstranetu, a nowy uczeń otrzymuje e-mail z loginem i hasłem przy ręcznym tworzeniu i imporcie XLSX. Dodano także kafelek integracji Microsoft Teams.
+
+### 📊 Raporty i migracja
+Dodano eksport eNPS według działów do Excela. Migracja oferuje teraz wybór portalu docelowego i czytelne błędy przenoszenia, a portal „tylko do odczytu" jest rozpoznawany z banerem i ukończeniem bez cichych strat danych.
+
+---
+
+## PT (Português)
+## ✨ Destaques desta versão
+
+### 💳 Pagamentos em USD via Robokassa
+Os pagamentos diretos em USD agora abrem via Robokassa com confirmação do status do pedido via LMS, e o preço final em USD é exibido ao lado do formulário e no cabeçalho da janela do pedido. O checkout fechado e o aviso de cobrança foram traduzidos para 18 idiomas.
+
+### 📚 SCORM e lições
+O SCORM 2004 3rd Edition agora é iniciado em uma nova sessão para cada lição, e o resultado 1.2 é preservado ao trocar de lição na tentativa atual do curso. No Android, o problema de exibição do SCORM iSpring foi corrigido — o quadro não cai mais abaixo de 70% da tela.
+
+### 🎯 Avaliação 360° e competências
+Os resultados do aluno abrem com uma matriz resumida, as metas aparecem nas conclusões e a matriz exibe cinco níveis. Os perfis de competência ganharam cópia, busca e exportação para Excel, e a seleção de colaboradores e as tarefas 360° foram corrigidas.
+
+### 👥 Empresa e extranet
+Foram adicionados criação, importação e login na extranet, e o novo aluno recebe um e-mail com login e senha na criação manual e na importação XLSX. Também foi adicionado um bloco de integração do Microsoft Teams.
+
+### 📊 Relatórios e migração
+Foi adicionada a exportação de eNPS por departamento para Excel. A migração agora oferece seleção do portal de destino e erros de transferência claros, e um portal "somente leitura" é reconhecido com banner e conclusão sem perdas silenciosas.
+
+---
+
+## ES (Español)
+## ✨ Lo más destacado de esta versión
+
+### 💳 Pagos en USD mediante Robokassa
+Los pagos directos en USD ahora se abren mediante Robokassa con confirmación del estado del pedido a través del LMS, y el precio final en USD se muestra junto al formulario y en el encabezado de la ventana del pedido. El checkout cerrado y el aviso de cargo se han traducido a 18 idiomas.
+
+### 📚 SCORM y lecciones
+SCORM 2004 3rd Edition ahora se inicia en una nueva sesión para cada lección, y el resultado 1.2 se conserva al cambiar de lección en el intento actual del curso. En Android se corrigió el problema de visualización de SCORM iSpring — el marco ya no baja del 70% de la pantalla.
+
+### 🎯 Evaluación 360° y competencias
+Los resultados del alumno se abren con una matriz resumen, los objetivos aparecen en las conclusiones y la matriz muestra cinco niveles. Los perfiles de competencia incorporan copia, búsqueda y exportación a Excel, y se corrigieron la selección de empleados y las tareas 360°.
+
+### 👥 Empresa y extranet
+Se añadieron la creación, importación e inicio de sesión en la extranet, y el nuevo alumno recibe un correo con usuario y contraseña al crearlo manualmente y al importar XLSX. También se añadió un mosaico de integración de Microsoft Teams.
+
+### 📊 Informes y migración
+Se añadió la exportación de eNPS por departamento a Excel. La migración ahora ofrece selección del portal de destino y errores de transferencia claros, y un portal "solo lectura" se reconoce con un aviso y una finalización sin pérdidas silenciosas.
+
+---
+
+## VN (Tiếng Việt)
+## ✨ Điểm nổi bật trong bản phát hành này
+
+### 💳 Thanh toán USD qua Robokassa
+Thanh toán trực tiếp bằng USD giờ mở qua Robokassa với xác nhận trạng thái đơn hàng qua LMS, và giá USD cuối cùng được hiển thị cạnh biểu mẫu và trong tiêu đề cửa sổ đơn hàng. Quy trình thanh toán đóng và cảnh báo trừ tiền đã được dịch sang 18 ngôn ngữ.
+
+### 📚 SCORM và bài học
+SCORM 2004 3rd Edition giờ khởi chạy trong phiên mới cho mỗi bài học, và kết quả 1.2 được giữ lại khi chuyển bài trong lần thử khóa học hiện tại. Trên Android, lỗi hiển thị SCORM iSpring đã được khắc phục — khung không còn thấp hơn 70% màn hình.
+
+### 🎯 Đánh giá 360° và năng lực
+Kết quả của học viên mở với ma trận tổng hợp, mục tiêu được hiển thị trong phần kết luận và ma trận hiển thị năm cấp độ. Hồ sơ năng lực có thêm sao chép, tìm kiếm và xuất Excel, đồng thời đã sửa lỗi chọn nhân viên và nhiệm vụ 360°.
+
+### 👥 Công ty và extranet
+Đã thêm tạo, nhập và đăng nhập extranet, và học viên mới nhận email chứa tên đăng nhập và mật khẩu khi tạo thủ công và nhập XLSX. Một ô tích hợp Microsoft Teams cũng đã được thêm.
+
+### 📊 Báo cáo và di chuyển
+Đã thêm xuất eNPS theo phòng ban ra Excel. Di chuyển giờ có lựa chọn cổng đích và thông báo lỗi rõ ràng, và cổng "chỉ đọc" được nhận diện với biểu ngữ và hoàn thành mà không mất dữ liệu âm thầm.
+
+---
+
+## ZH (中文)
+## ✨ 本次发布亮点
+
+### 💳 通过 Robokassa 进行 USD 支付
+直接 USD 支付现在通过 Robokassa 打开，并通过 LMS 确认订单状态，最终 USD 价格显示在表单旁和订单窗口标题中。封闭式结账和扣款警告已翻译成 18 种语言。
+
+### 📚 SCORM 与课程
+SCORM 2004 3rd Edition 现在为每节课启动新会话，并在当前课程尝试中切换课程时保留 1.2 结果。Android 上 SCORM iSpring 的显示问题已修复——框架不再低于屏幕的 70%。
+
+### 🎯 360° 评估与能力
+学员结果以汇总矩阵打开，结论中显示目标，矩阵显示五个等级。能力档案新增复制、搜索和 Excel 导出，并修复了员工选择和 360° 任务。
+
+### 👥 公司与外联网
+新增外联网的创建、导入和登录，手动创建和 XLSX 导入时新学员会收到包含登录名和密码的邮件。还新增了 Microsoft Teams 集成磁贴。
+
+### 📊 报告与迁移
+新增按部门导出 eNPS 到 Excel。迁移现在提供目标门户选择和清晰的传输错误，并且"只读"门户会被识别，显示提示条并完成流程而不会静默丢失数据。
+
+---
+
+## JA (日本語)
+## ✨ このリリースのハイライト
+
+### 💳 Robokassa による USD 決済
+直接 USD 決済が Robokassa 経由で開くようになり、LMS を通じて注文ステータスを確認します。最終的な USD 価格はフォームの横と注文ウィンドウのヘッダーに表示されます。クローズドチェックアウトと請求警告は 18 言語に翻訳されました。
+
+### 📚 SCORM とレッスン
+SCORM 2004 3rd Edition はレッスンごとに新しいセッションで起動するようになり、現在のコース試行内でレッスンを切り替えても結果 1.2 が保持されます。Android での SCORM iSpring の表示問題が修正され、フレームが画面の 70% を下回らなくなりました。
+
+### 🎯 360° 評価とコンピテンシー
+学習者の結果がサマリーマトリクス付きで開き、結論に目標が表示され、マトリクスには 5 つのレベルが表示されます。コンピテンシープロファイルにコピー、検索、Excel エクスポートが追加され、従業員選択と 360° タスクが修正されました。
+
+### 👥 会社とエクストラネット
+エクストラネットの作成、インポート、ログインが追加され、手動作成と XLSX インポート時に新しい学習者へログイン名とパスワードのメールが送信されます。Microsoft Teams 統合タイルも追加されました。
+
+### 📊 レポートと移行
+部門別の eNPS の Excel エクスポートが追加されました。移行では移行先ポータルの選択と明確な転送エラーが提供され、「読み取り専用」ポータルはバナー付きで認識され、サイレントなデータ損失なしに完了します。
+
+---
+
+## KZ (Қазақша)
+## ✨ Осы релиздегі басты жаңалықтар
+
+### 💳 Robokassa арқылы USD төлемдері
+Тікелей USD төлемдері енді LMS арқылы тапсырыс күйін растаумен Robokassa арқылы ашылады, ал соңғы USD бағасы форманың жанында және тапсырыс терезесінің тақырыбында көрсетіледі. Жабық төлем рәсімі мен есептен шығару туралы ескерту 18 тілге аударылды.
+
+### 📚 SCORM және сабақтар
+SCORM 2004 3rd Edition енді әр сабақ үшін жаңа сеанста іске қосылады, ал ағымдағы курс әрекетінде сабақ ауысқанда 1.2 нәтижесі сақталады. Android жүйесінде SCORM iSpring көрсету мәселесі түзетілді — фрейм енді экранның 70%-ынан төмен түспейді.
+
+### 🎯 360° бағалау және құзыреттер
+Оқушының нәтижелері жиынтық матрицамен ашылады, қорытындыларда мақсаттар көрсетіледі, ал матрица бес деңгейді көрсетеді. Құзыреттілік профильдеріне көшіру, іздеу және Excel-ге экспорттау қосылды, қызметкерлерді таңдау және 360° тапсырмалары түзетілді.
+
+### 👥 Компания және экстранет
+Экстранетті құру, импорттау және кіру қосылды, ал жаңа оқушыға қолмен құру және XLSX импорты кезінде логин мен құпиясөз бар хат жіберіледі. Сондай-ақ Microsoft Teams интеграциясының плиткасы қосылды.
+
+### 📊 Есептер және көшіру
+Бөлімдер бойынша eNPS-ті Excel-ге экспорттау қосылды. Көшіру енді мақсатты порталды таңдауды және түсінікті тасымалдау қателерін ұсынады, ал «тек оқуға арналған» портал баннермен танылып, үнсіз деректер жоғалтусыз аяқталады.
+
+---
+
+## AR (العربية)
+## ✨ أبرز ما في هذا الإصدار
+
+### 💳 مدفوعات USD عبر Robokassa
+تُفتح المدفوعات المباشرة بالدولار الأمريكي الآن عبر Robokassa مع تأكيد حالة الطلب من خلال LMS، ويُعرض السعر النهائي بالدولار بجوار النموذج وفي عنوان نافذة الطلب. تمت ترجمة الدفع المغلق وتحذير الخصم إلى 18 لغة.
+
+### 📚 SCORM والدروس
+يبدأ SCORM 2004 3rd Edition الآن في جلسة جديدة لكل درس، ويُحفظ النتيجة 1.2 عند تبديل الدروس ضمن المحاولة الحالية للدورة. على Android تم إصلاح مشكلة عرض SCORM iSpring — لم يعد الإطار ينخفض عن 70% من الشاشة.
+
+### 🎯 تقييم 360° والكفاءات
+تُفتح نتائج المتعلم مع مصفوفة ملخصة، وتظهر الأهداف في الاستنتاجات، وتعرض المصفوفة خمسة مستويات. أضيفت إلى ملفات الكفاءات وظائف النسخ والبحث والتصدير إلى Excel، وتم إصلاح اختيار الموظفين ومهام 360°.
+
+### 👥 الشركة والشبكة الخارجية
+أضيف إنشاء الشبكة الخارجية واستيرادها وتسجيل الدخول إليها، ويتلقى المتعلم الجديد بريدًا يحتوي على اسم المستخدم وكلمة المرور عند الإنشاء اليدوي واستيراد XLSX. كما أضيفت بطاقة تكامل Microsoft Teams.
+
+### 📊 التقارير والترحيل
+أضيف تصدير eNPS حسب القسم إلى Excel. يوفر الترحيل الآن اختيار البوابة الهدف وأخطاء نقل واضحة، ويتم التعرف على البوابة "للقراءة فقط" مع شريط تنبيه وإكمال دون فقدان صامت للبيانات.
+
+---
+
+## ID (Bahasa Indonesia)
+## ✨ Sorotan rilis ini
+
+### 💳 Pembayaran USD melalui Robokassa
+Pembayaran langsung dalam USD kini dibuka melalui Robokassa dengan konfirmasi status pesanan melalui LMS, dan harga akhir dalam USD ditampilkan di samping formulir serta di header jendela pesanan. Checkout tertutup dan peringatan penagihan telah diterjemahkan ke 18 bahasa.
+
+### 📚 SCORM dan pelajaran
+SCORM 2004 3rd Edition kini diluncurkan dalam sesi baru untuk setiap pelajaran, dan hasil 1.2 dipertahankan saat berpindah pelajaran dalam percobaan kursus saat ini. Di Android, masalah tampilan SCORM iSpring telah diperbaiki — bingkai tidak lagi turun di bawah 70% layar.
+
+### 🎯 Penilaian 360° dan kompetensi
+Hasil peserta didik terbuka dengan matriks ringkasan, tujuan ditampilkan dalam kesimpulan, dan matriks menampilkan lima tingkat. Profil kompetensi kini memiliki salin, pencarian, dan ekspor Excel, serta pemilihan karyawan dan tugas 360° telah diperbaiki.
+
+### 👥 Perusahaan dan ekstranet
+Pembuatan, impor, dan masuk ke ekstranet telah ditambahkan, dan peserta didik baru menerima email berisi nama pengguna dan kata sandi saat dibuat manual dan impor XLSX. Tile integrasi Microsoft Teams juga telah ditambahkan.
+
+### 📊 Laporan dan migrasi
+Ekspor eNPS per departemen ke Excel telah ditambahkan. Migrasi kini menawarkan pemilihan portal tujuan dan kesalahan transfer yang jelas, dan portal "hanya baca" dikenali dengan banner serta penyelesaian tanpa kehilangan data diam-diam.
+
+---
+
+## MS (Bahasa Melayu)
+## ✨ Sorotan keluaran ini
+
+### 💳 Pembayaran USD melalui Robokassa
+Pembayaran langsung dalam USD kini dibuka melalui Robokassa dengan pengesahan status pesanan melalui LMS, dan harga akhir dalam USD dipaparkan di sebelah borang serta dalam pengepala tetingkap pesanan. Pembayaran tertutup dan amaran caj telah diterjemahkan ke 18 bahasa.
+
+### 📚 SCORM dan pelajaran
+SCORM 2004 3rd Edition kini dilancarkan dalam sesi baharu untuk setiap pelajaran, dan keputusan 1.2 dikekalkan apabila menukar pelajaran dalam percubaan kursus semasa. Di Android, masalah paparan SCORM iSpring telah dibaiki — bingkai tidak lagi jatuh di bawah 70% skrin.
+
+### 🎯 Penilaian 360° dan kompetensi
+Keputusan pelajar dibuka dengan matriks ringkasan, matlamat dipaparkan dalam kesimpulan, dan matriks menunjukkan lima tahap. Profil kompetensi kini mempunyai salin, carian dan eksport Excel, serta pemilihan pekerja dan tugasan 360° telah dibaiki.
+
+### 👥 Syarikat dan ekstranet
+Penciptaan, import dan log masuk ekstranet telah ditambah, dan pelajar baharu menerima e-mel dengan nama log masuk dan kata laluan semasa penciptaan manual dan import XLSX. Jubin integrasi Microsoft Teams juga telah ditambah.
+
+### 📊 Laporan dan migrasi
+Eksport eNPS mengikut jabatan ke Excel telah ditambah. Migrasi kini menawarkan pemilihan portal destinasi dan ralat pemindahan yang jelas, dan portal "baca sahaja" dikenali dengan sepanduk serta penyiapan tanpa kehilangan data senyap.
+
+---
+
+## TH (ไทย)
+## ✨ ไฮไลต์ของรีลีสนี้
+
+### 💳 การชำระเงิน USD ผ่าน Robokassa
+การชำระเงิน USD โดยตรงเปิดผ่าน Robokassa พร้อมยืนยันสถานะคำสั่งซื้อผ่าน LMS และแสดงราคา USD สุดท้ายข้างแบบฟอร์มและในส่วนหัวของหน้าต่างคำสั่งซื้อ ขั้นตอนชำระเงินแบบปิดและคำเตือนการตัดเงินได้รับการแปลเป็น 18 ภาษา
+
+### 📚 SCORM และบทเรียน
+SCORM 2004 3rd Edition เริ่มในเซสชันใหม่สำหรับแต่ละบทเรียน และผลลัพธ์ 1.2 ถูกเก็บรักษาไว้เมื่อเปลี่ยนบทเรียนในการลองหลักสูตรปัจจุบัน บน Android แก้ไขปัญหาการแสดงผล SCORM iSpring แล้ว — เฟรมไม่ต่ำกว่า 70% ของหน้าจออีกต่อไป
+
+### 🎯 การประเมิน 360° และสมรรถนะ
+ผลลัพธ์ของผู้เรียนเปิดพร้อมเมทริกซ์สรุป เป้าหมายแสดงในข้อสรุป และเมทริกซ์แสดงห้าระดับ โปรไฟล์สมรรถนะมีฟังก์ชันคัดลอก ค้นหา และส่งออก Excel เพิ่มขึ้น และแก้ไขการเลือกพนักงานและงาน 360° แล้ว
+
+### 👥 บริษัทและเอ็กซ์ทราเน็ต
+เพิ่มการสร้าง การนำเข้า และการเข้าสู่ระบบเอ็กซ์ทราเน็ต และผู้เรียนใหม่จะได้รับอีเมลที่มีชื่อผู้ใช้และรหัสผ่านเมื่อสร้างด้วยมือและนำเข้า XLSX นอกจากนี้ยังเพิ่มไทล์การผสานรวม Microsoft Teams
+
+### 📊 รายงานและการย้ายข้อมูล
+เพิ่มการส่งออก eNPS ตามแผนกเป็น Excel การย้ายข้อมูลมีตัวเลือกพอร์ทัลปลายทางและข้อผิดพลาดการโอนที่ชัดเจน และพอร์ทัล "อ่านอย่างเดียว" ถูกตรวจรู้พร้อมแบนเนอร์และเสร็จสิ้นโดยไม่สูญเสียข้อมูลอย่างเงียบ ๆ
