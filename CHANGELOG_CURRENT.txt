@@ -1,0 +1,141 @@
+## RU (Русский)
+## ✨ Главное в этом релизе
+
+### 🎬 Стабильный запуск курса
+Исправлено поведение плеера при повторной активации модуля на старте курса: теперь плеер больше не закрывается в этот момент.
+
+---
+
+## EN (English)
+## ✨ Highlights of this release
+
+### 🎬 Stable course launch
+Fixed the player behavior when a module is re-activated at the start of a course: the player no longer closes at that moment.
+
+---
+
+## UA (Українська)
+## ✨ Головне в цьому релізі
+
+### 🎬 Стабільний запуск курсу
+Виправлено поведінку плеєра під час повторної активації модуля на старті курсу: тепер плеєр більше не закривається в цей момент.
+
+---
+
+## FR (Français)
+## ✨ Points clés de cette version
+
+### 🎬 Lancement de cours stable
+Correction du comportement du lecteur lors de la réactivation d'un module au démarrage d'un cours : le lecteur ne se ferme plus à ce moment-là.
+
+---
+
+## IT (Italiano)
+## ✨ Punti salienti di questa versione
+
+### 🎬 Avvio del corso stabile
+Corretto il comportamento del player quando un modulo viene riattivato all'inizio di un corso: ora il player non si chiude più in quel momento.
+
+---
+
+## DE (Deutsch)
+## ✨ Highlights dieses Releases
+
+### 🎬 Stabiler Kursstart
+Das Verhalten des Players bei der erneuten Aktivierung eines Moduls zu Kursbeginn wurde korrigiert: Der Player schließt sich in diesem Moment nicht mehr.
+
+---
+
+## TR (Türkçe)
+## ✨ Bu sürümün öne çıkanları
+
+### 🎬 Kararlı kurs başlangıcı
+Kurs başlangıcında bir modül yeniden etkinleştirildiğinde oynatıcının davranışı düzeltildi: oynatıcı artık bu anda kapanmıyor.
+
+---
+
+## PL (Polski)
+## ✨ Najważniejsze w tym wydaniu
+
+### 🎬 Stabilne uruchamianie kursu
+Poprawiono zachowanie odtwarzacza przy ponownej aktywacji modułu na początku kursu: odtwarzacz nie zamyka się już w tym momencie.
+
+---
+
+## PT (Português)
+## ✨ Destaques desta versão
+
+### 🎬 Início de curso estável
+Corrigido o comportamento do player ao reativar um módulo no início de um curso: o player não fecha mais nesse momento.
+
+---
+
+## ES (Español)
+## ✨ Lo más destacado de esta versión
+
+### 🎬 Inicio de curso estable
+Se corrigió el comportamiento del reproductor al reactivar un módulo al inicio de un curso: el reproductor ya no se cierra en ese momento.
+
+---
+
+## VN (Tiếng Việt)
+## ✨ Điểm nổi bật trong bản phát hành này
+
+### 🎬 Khởi chạy khóa học ổn định
+Đã sửa hành vi của trình phát khi một mô-đun được kích hoạt lại lúc bắt đầu khóa học: trình phát không còn đóng vào thời điểm đó nữa.
+
+---
+
+## ZH (中文)
+## ✨ 本次发布亮点
+
+### 🎬 稳定的课程启动
+修复了课程开始时重新激活模块时播放器的行为：播放器此时不再关闭。
+
+---
+
+## JA (日本語)
+## ✨ このリリースの主なポイント
+
+### 🎬 安定したコース起動
+コース開始時にモジュールが再アクティブ化された際のプレーヤーの動作を修正しました。このタイミングでプレーヤーが閉じなくなりました。
+
+---
+
+## KZ (Қазақша)
+## ✨ Осы релиздегі басты жаңалықтар
+
+### 🎬 Курсты тұрақты бастау
+Курс басында модуль қайта белсендірілгенде ойнатқыштың әрекеті түзетілді: енді ойнатқыш бұл сәтте жабылмайды.
+
+---
+
+## AR (العربية)
+## ✨ أبرز ما في هذا الإصدار
+
+### 🎬 بدء دورة مستقر
+تم إصلاح سلوك المشغّل عند إعادة تنشيط وحدة في بداية الدورة: لم يعد المشغّل يُغلق في تلك اللحظة.
+
+---
+
+## ID (Bahasa Indonesia)
+## ✨ Sorotan rilis ini
+
+### 🎬 Peluncuran kursus yang stabil
+Perilaku pemutar saat modul diaktifkan kembali di awal kursus telah diperbaiki: pemutar tidak lagi tertutup pada saat itu.
+
+---
+
+## MS (Bahasa Melayu)
+## ✨ Sorotan dalam keluaran ini
+
+### 🎬 Pelancaran kursus yang stabil
+Tingkah laku pemain apabila modul diaktifkan semula pada permulaan kursus telah dibaiki: pemain tidak lagi ditutup pada saat itu.
+
+---
+
+## TH (ไทย)
+## ✨ ไฮไลต์ของรีลีสนี้
+
+### 🎬 การเริ่มคอร์สที่เสถียร
+แก้ไขพฤติกรรมของเครื่องเล่นเมื่อโมดูลถูกเปิดใช้งานอีกครั้งในช่วงเริ่มต้นคอร์ส: ตอนนี้เครื่องเล่นจะไม่ปิดในจังหวะนั้นอีกต่อไป
